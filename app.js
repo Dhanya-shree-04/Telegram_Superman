@@ -5,7 +5,7 @@ const { message } = require('telegraf/filters')
 dotenv.config()
 let bot=new Telegraf(process.env.TOKEN)
 bot.start((ctx)=>{
-    ctx.reply('Hi,there  im a SECE counsellor bot')
+    ctx.reply('Hi,there  im a Superman counsellor bot')
 })
 bot.command('location',(ctx)=>{
     ctx.replyWithLocation(10.82696,77.0601)
